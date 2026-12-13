@@ -2,11 +2,7 @@
 # This will take a turtle formated RDF file and output a RDF/XML
 # and JSON-LD version of the file.
 # Requirements:
-#      pip3 install rdflib
-#      pip3 install rdflib-jsonld
-#      pip3 install lxml
-
-from __future__ import absolute_import, division, print_function
+#      pip3 install -r requirements.txt
 
 from rdflib import Graph
 from lxml import etree

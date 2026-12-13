@@ -1,6 +1,6 @@
 # trellis-vocabulary
 
-[![Build Status](https://travis-ci.com/trellis-ldp/trellis-vocabulary.svg?branch=main)](https://travis-ci.com/trellis-ldp/trellis-vocabulary)
+[![Build Status](https://github.com/trellis-ldp/trellis-vocabulary/actions/workflows/ci-config.yml/badge.svg?branch=main)](https://github.com/trellis-ldp/trellis-vocabulary/actions/workflows/ci-config.yml)
 
 Vocabularies for the Trellis repository
 

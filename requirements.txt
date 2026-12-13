@@ -1,5 +1,4 @@
-html5validator
-flake8
-rdflib
-rdflib-jsonld
-lxml
+html5validator==0.4.2
+flake8==7.5.0
+rdflib==7.6.0
+lxml==6.2.1
